@@ -1,0 +1,8 @@
+.venv
+*2023/
+*pptx*
+*.csv*
+analise
+*__pycache__*
+*.ipynb*
+*.docx*
